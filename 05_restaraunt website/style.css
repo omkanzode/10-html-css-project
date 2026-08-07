@@ -32,7 +32,7 @@
 }
 
 .hero .imgdiv {
-    border: 1px solid black;
+    /* border: 1px solid black; */
     width: 50%;
     height: 200px;
     height: inherit;
@@ -55,7 +55,7 @@
     justify-content: center;
     align-items: center;
     height: 500px;
-    border: 1px solid black;
+    /* border: 1px solid black; */
 }
 
 .hero .textdiv #para {
@@ -105,7 +105,7 @@
 .icons {
     height: 100px;
     width: 100%;
-    border: 1px solid black;
+    /* border: 1px solid black; */
     display: flex;
     justify-content: space-evenly;
     margin-top: 20px;
@@ -191,4 +191,78 @@
 
 .item7 {
     grid-area: I7;
+}
+
+/* footer  */
+
+
+footer{
+    
+    display: flex;
+    min-height: 200px;
+    width: 100%;
+    background-color: bisque;
+    /* border: 2px solid black; */
+    margin-top: 600px;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.png img{
+    height: 30px;
+    width: 30px;
+}
+
+.inputdiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputdiv h2,input .png{
+    margin: 10px;
+}
+
+.inputdiv #ipelement{
+    padding: 8px;
+    margin: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+#follow{
+    margin: 10px;
+    /* border: 1px solid black; */
+
+}
+
+.png{
+    width: 200px;
+    display: flex;
+    /* border: 1px solid black; */
+    justify-content: space-evenly;
+
+}
+
+.mainlink  dl dt{
+    margin: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.mainlink{
+    text-align: center;
+}
+
+
+.support  dl dt{
+    margin: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.support{
+    text-align: center;
 }
